@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: Cite the published paper and include a permalink to the revision of this
+  repository used.
+title: Ephemeral Polymorphic Defense published-results verification
+type: software
+authors:
+- family-names: Le
+  given-names: Dat
+repository-code: https://github.com/anhdatle/epd-iconip2026
+preferred-citation:
+  type: conference-paper
+  title: 'Ephemeral Polymorphic Defense: A Preliminary Study of Small Language Model
+    Agents for Cloud Security Automation'
+  doi: 10.1007/978-981-92-8233-3_35
+  year: 2026
+  authors:
+  - family-names: Ngo
+    given-names: Thach
+  - family-names: Nguyen
+    given-names: Quan
+  - family-names: Le
+    given-names: Dat
+  - family-names: Rajasegarar
+    given-names: Sutharshan
+  - family-names: Nguyen
+    given-names: Thanh Thi
+  - family-names: Angelova
+    given-names: Maia
+  - family-names: Dang
+    given-names: Quang-Vinh
+  - family-names: Dinh
+    given-names: Minh Ngoc
