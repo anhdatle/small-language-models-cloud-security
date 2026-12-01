@@ -4,6 +4,10 @@
 
 This repository contains a Python script that recounts the published aggregate ASR and TSR comparisons for five matched models on ten benchmarks. The input CSV contains the printed percentages for the matched static and EPD configurations in Tables 3 and 4.
 
+## Method walkthrough
+
+![Animated walkthrough of task planning, prompt assembly, model loading and session teardown](./paper-797-epd-method.gif)
+
 ## Recount the paper tables
 
 Run from the repository root with Python 3.9 or later. The script uses the Python standard library and reads the bundled CSV.
