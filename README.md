@@ -1,6 +1,8 @@
-# Ephemeral Polymorphic Defense
+# Ephemeral Polymorphic Defense: A Preliminary Study of Small Language Model Agents for Cloud Security Automation
 
-This repository accompanies [Ephemeral Polymorphic Defense: A Preliminary Study of Small Language Model Agents for Cloud Security Automation](https://doi.org/10.1007/978-981-92-8233-3_35). It contains a Python script that recounts the published aggregate ASR and TSR comparisons for five matched models on ten benchmarks. The input CSV contains the printed percentages for the matched static and EPD configurations in Tables 3 and 4.
+[Published paper on Springer](https://doi.org/10.1007/978-981-92-8233-3_35) | [Data sources](DATA.md) | [How to cite](CITATION.md)
+
+This repository contains a Python script that recounts the published aggregate ASR and TSR comparisons for five matched models on ten benchmarks. The input CSV contains the printed percentages for the matched static and EPD configurations in Tables 3 and 4.
 
 ## Recount the paper tables
 

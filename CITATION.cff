@@ -6,7 +6,7 @@ type: software
 authors:
 - family-names: Le
   given-names: Dat
-repository-code: https://github.com/anhdatle/epd-iconip2026
+repository-code: https://github.com/anhdatle/small-language-models-cloud-security
 preferred-citation:
   type: conference-paper
   title: 'Ephemeral Polymorphic Defense: A Preliminary Study of Small Language Model
